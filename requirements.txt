@@ -1,0 +1,6 @@
+streamlit>=1.50
+huggingface_hub>=0.30
+pandas
+streamlit-image-coordinates==0.4.1
+requests
+Pillow
